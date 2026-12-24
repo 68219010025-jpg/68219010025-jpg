@@ -1,4 +1,33 @@
-# CV - ชยางกูร ราชกิจชอบ (IT Student Portfolio)
+# Hi 👋 My name is ชยางกูร ราชกิจชอบ
+
+---
+
+- 🌍 I'm based in Krabi
+- ✉️ You can contact me at [68219010025@kbtc.ac.th](mailto:68219010025@kbtc.ac.th)
+
+<p align="left">
+  <a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="36" height="36" alt="PHP" /></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" /></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" /></a>
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" /></a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="36" height="36" alt="VS Code" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="36" height="36" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="36" height="36" alt="CSS" /></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" /></a>
+  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="36" height="36" alt="Arduino" /></a>
+</p>
+
+### Socials
+
+<p align="left">
+  <a href="https://github.com/68219010025-jpg" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="32" height="32" alt="GitHub" /></a>
+  <a href="https://www.facebook.com/<ชื่อผู้ใช้หรือลิงก์-facebook>" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" width="32" height="32" alt="Facebook" /></a>
+</p>
+
+---
+
+## CV - ชยางกูร ราชกิจชอบ (IT Student Portfolio)
 
 เว็บไซต์เรซูเม่ (CV / Portfolio) แบบหน้าเดียวสำหรับแนะนำตัว ประวัติการศึกษา และเป้าหมายการหาที่ฝึกงานของ **ชยางกูร ราชกิจชอบ** นักเรียนระดับชั้น ปวช.2 แผนกเทคโนโลยีสารสนเทศ (IT) วิทยาลัยเทคนิคกระบี่
 
@@ -32,7 +61,7 @@
 - **รองรับทุกหน้าจอ (Responsive):** ปรับการจัดวางอัตโนมัติทั้งบนคอมพิวเตอร์และมือถือ
 - **พร้อมสั่งพิมพ์ / บันทึกเป็น PDF:** มีสไตล์ `@media print` ช่วยซ่อนปุ่มจัดการรูปและหน้าต่าง Modal อัตโนมัติเมื่อพิมพ์เอกสาร
 
-## เทคโนโลยีที่ใช้ (Tech Stack)
+## เทคโนโลยีที่ใช้ในหน้าเว็บ CV
 
 - **HTML5**
 - **CSS3** (Flexbox, Media Queries, Print Styles)
@@ -52,7 +81,7 @@
 
 1. ดาวน์โหลดหรือโคลนโปรเจกต์นี้ไปไว้ในเครื่อง:
    ```bash
-   git clone [https://github.com/chayangkul-it/](https://github.com/chayangkul-it/)<ชื่อ-repository>.git
+   git clone [https://github.com/68219010025-jpg/](https://github.com/68219010025-jpg/)<ชื่อ-repository>.git
    ```
 2. วางไฟล์รูปโปรไฟล์ชื่อ `profile.jpg` ไว้ในโฟลเดอร์เดียวกับ `index.html` (หรือเปิดเว็บแล้วกดปุ่ม **เปลี่ยนรูปโปรไฟล์** แทนก็ได้)
 3. เปิดไฟล์ `index.html` ด้วยเว็บเบราว์เซอร์
@@ -69,5 +98,6 @@
 ## ช่องทางการติดต่อ (Contact)
 
 - **โทรศัพท์:** `09X-XXX-XXXX`
-- **อีเมล:** `chayangkul.r@example.com`
-- **GitHub:** [github.com/chayangkul-it](https://github.com/chayangkul-it)
+- **อีเมล:** [68219010025@kbtc.ac.th](mailto:68219010025@kbtc.ac.th)
+- **GitHub:** [github.com/68219010025-jpg](https://github.com/68219010025-jpg)
+- **Facebook:** [ใส่ชื่อหรือลิงก์ Facebook ของคุณ](https://www.facebook.com/<ชื่อผู้ใช้หรือลิงก์-facebook>)
